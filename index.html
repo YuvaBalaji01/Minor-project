@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PlantCare AI | Disease Detector</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="card">
+        <header>
+            <h1>🌱 PlantCare AI</h1>
+            <p>Upload a photo of your plant's leaf to detect diseases instantly.</p>
+        </header>
+
+        <div class="upload-section">
+            <label for="imageInput" class="custom-file-upload">
+                <span>Click to upload image</span>
+                <input type="file" id="imageInput" accept="image/*" onchange="previewFile()">
+            </label>
+            
+            <div class="preview-container">
+                <img id="previewImage" src="" alt="Image Preview">
+            </div>
+        </div>
+
+        <button class="detect-btn" onclick="predictDisease()">
+            <span>Scan Leaf</span>
+        </button>
+
+        <div class="result-area">
+            <p id="result">Your analysis will appear here</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
